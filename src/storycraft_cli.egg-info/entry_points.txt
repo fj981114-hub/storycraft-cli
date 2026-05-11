@@ -1,0 +1,2 @@
+[console_scripts]
+storycraft = storycraft_cli.cli:main
